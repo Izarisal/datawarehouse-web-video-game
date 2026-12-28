@@ -1,0 +1,147 @@
+[
+  {
+    "name": "frontend-design",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+    "blob": "a5333457c414d20d625f307df945842c0952ecc3"
+  },
+  {
+    "name": "frontend-design",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt",
+    "blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+  },
+  {
+    "name": "canvas-design",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+    "blob": "9f63fee82de84cd4230e1d0e322247b61eb4c94c"
+  },
+  {
+    "name": "canvas-design",
+    "source": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/LICENSE.txt",
+    "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9"
+  },
+  {
+    "name": "emil-design-eng",
+    "source": "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md",
+    "blob": "b2eadde239a648f452c7ab3ec808de1672dfe7e3"
+  },
+  {
+    "name": "emil-design-eng",
+    "source": "https://github.com/emilkowalski/skills/blob/main/LICENSE",
+    "blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b"
+  },
+  {
+    "name": "emil-design-eng",
+    "source": "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/RECIPES.md",
+    "blob": "690e7e65c42189292d1d4468e9f477795d3610cf"
+  },
+  {
+    "name": "emil-design-eng",
+    "source": "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/TECHNIQUES.md",
+    "blob": "3b959d0c2602beda856ef485623e16fbcb580a98"
+  },
+  {
+    "name": "gsap-core",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-core/SKILL.md",
+    "blob": "98639432f4112b664aa5e53cf5d8ea1a4697eff9"
+  },
+  {
+    "name": "gsap-core",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/LICENSE",
+    "blob": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8"
+  },
+  {
+    "name": "gsap-timeline",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-timeline/SKILL.md",
+    "blob": "1fed372b0e5276b2a207d80bc23f81180a0dff55"
+  },
+  {
+    "name": "gsap-timeline",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/LICENSE",
+    "blob": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8"
+  },
+  {
+    "name": "gsap-scrolltrigger",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-scrolltrigger/SKILL.md",
+    "blob": "6d8c09f2136c108595c9e0db859c4a39460e99cf"
+  },
+  {
+    "name": "gsap-scrolltrigger",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/LICENSE",
+    "blob": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8"
+  },
+  {
+    "name": "gsap-performance",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-performance/SKILL.md",
+    "blob": "05792acf5b0ea7fd30042cdc5e91282e8e047898"
+  },
+  {
+    "name": "gsap-performance",
+    "source": "https://github.com/greensock/gsap-skills/blob/main/LICENSE",
+    "blob": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8"
+  },
+  {
+    "name": "avoid-ai-design",
+    "source": "https://github.com/funboy322/avoid-ai-design/blob/main/SKILL.md",
+    "blob": "fc1fdaa65d5151f41bd05face2cdddd16579ac7e"
+  },
+  {
+    "name": "avoid-ai-design",
+    "source": "https://github.com/funboy322/avoid-ai-design/blob/main/LICENSE",
+    "blob": "2f672daac0846d873943ef6f62f3794ab406092e"
+  },
+  {
+    "name": "avoid-ai-design",
+    "source": "https://github.com/funboy322/avoid-ai-design/blob/main/references/ai-tells-catalog.md",
+    "blob": "fb91ea0b92beb4197867da1be40c02f32d3d9660"
+  },
+  {
+    "name": "web-design-guidelines",
+    "source": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+    "blob": "6e67f6e080d104973fe89a7903464c74d980edca"
+  },
+  {
+    "name": "web-design-guidelines",
+    "source": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/references/command.md",
+    "blob": "3eb3a212b7b89493922ea418489d4c6f67ae8bd5"
+  },
+  {
+    "name": "agent-browser",
+    "source": "https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md",
+    "blob": "510bab4e072fb7259952950e23dc39983dd7da72"
+  },
+  {
+    "name": "agent-browser",
+    "source": "https://github.com/vercel-labs/agent-browser/blob/main/LICENSE",
+    "blob": "8226d363f88a734e52cc79ead7a5588cc55e76f7"
+  },
+  {
+    "name": "caveman",
+    "source": "https://github.com/JuliusBrussee/caveman/blob/main/skills/caveman/SKILL.md",
+    "blob": "9a94044529e5ee1576361c891b4a271504518e6f"
+  },
+  {
+    "name": "caveman",
+    "source": "https://github.com/JuliusBrussee/caveman/blob/main/LICENSE",
+    "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  {
+    "name": "grill-me",
+    "source": "https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md",
+    "blob": "3947ff9c4ad980d14fc07fccbf659d47c114e81d"
+  },
+  {
+    "name": "grill-me",
+    "source": "https://github.com/mattpocock/skills/blob/main/LICENSE",
+    "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
+  },
+  {
+    "name": "grilling",
+    "source": "https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md",
+    "blob": "bfbc297f16d840487f8682b91d40cd8004b1f8ce"
+  },
+  {
+    "name": "grilling",
+    "source": "https://github.com/mattpocock/skills/blob/main/LICENSE",
+    "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499"
+  }
+]

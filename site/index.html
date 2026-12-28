@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10111C">
+  <meta name="description" content="Telusuri 15.493 catatan game periode 1995–2015. Bandingkan penjualan global berdasarkan tahun rilis, genre, platform, dan penerbit. Data Warehouse Kelompok 4.">
+  <title>Penjualan Video Game 1995–2015 | Data Warehouse · Kelompok 4</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati navigasi</a>
+<header>
+  <div class="wrap top">
+    <a class="identity" href="#ringkasan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21v-8m6 8V7m6 14V2m6 19V9"/></svg>Data Warehouse</a>
+    <button id="menu" aria-controls="nav" aria-label="Menu navigasi" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+    <nav id="nav" aria-label="Navigasi utama">
+      <a href="#ringkasan" aria-current="location">Ringkasan</a>
+      <a href="#visualisasi">Tren</a>
+      <a href="#peringkat">Peringkat</a>
+      <a href="#perbandingan">Perbandingan</a>
+      <a href="#eksplorasi">Arsip</a>
+      <a href="#metode">Metode</a>
+    </nav>
+    <button title="Unduh semua catatan 1995–2015" id="download" class="outline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Unduh CSV</button>
+  </div>
+</header>
+<main id="konten" tabindex="-1">
+  <section id="ringkasan">
+    <div class="wrap hero">
+      <div class="intro">
+        <div class="period">Kelompok 04 <span>1995–2015</span></div>
+        <h1>Penjualan<br>Video Game</h1>
+        <p>Penjualan global tertinggi berasal dari rilisan 2008. Jumlah game mencapai puncaknya setahun kemudian.</p>
+        <div class="actions">
+          <a href="#visualisasi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>Lihat tren</a>
+          <a href="#eksplorasi">Jelajahi data</a>
+        </div>
+      </div>
+      <div id="cover"></div>
+    </div>
+    <div class="strip"><dl class="wrap stats" aria-label="Angka kunci 1995 sampai 2015"></dl></div>
+  </section>
+  <div class="wrap dashboard" role="region" aria-label="Visualisasi penjualan dan jumlah game tahun 1995 hingga 2015">
+    <section id="visualisasi">
+      <div class="chapter"><span>01</span>Tren tahunan</div>
+      <div class="heading">
+        <h2>Dua puncak, selisih satu tahun</h2>
+        <div class="toggle" id="display" role="group" aria-label="Tampilan tren tahunan">
+          <button aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16h18M6 14l5-6 4 4 6-7"/></svg>Grafik</button>
+          <button aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 10h18M3 15h18M10 10v10"/></svg>Tabel</button>
+        </div>
+      </div>
+      <div class="history">
+        <article class="sales">
+          <h3><span>2008</span>Penjualan tertinggi</h3>
+          <p>Penjualan global naik dari 611,13 juta unit untuk rilisan 2007 menjadi <b>678,90 juta unit</b> untuk rilisan 2008. Tahun itu tercatat 1.428 game.</p>
+        </article>
+        <article class="games">
+          <h3><span>2009</span>Jumlah game terbanyak</h3>
+          <p>Jumlah game naik menjadi <b>1.431 catatan</b>, sementara penjualan turun menjadi 667,30 juta unit. Jumlah game turun ke 546 pada 2013 lalu naik ke 614 pada 2015.</p>
+        </article>
+        <div id="annual"></div>
+        <div id="annualTable" class="tableWrap" tabindex="0" role="region" aria-label="Tabel tren tahunan" hidden></div>
+      </div>
+      <p class="note">Tahun menunjukkan waktu rilis game. Penjualan mencakup seluruh unit yang terjual secara global untuk rilisan tahun tersebut.</p>
+    </section>
+    <section id="peringkat">
+      <div class="chapter"><span>02</span>Peringkat</div>
+      <div class="heading">
+        <h2>Siapa yang memimpin?</h2>
+        <div class="toggle" id="ranking" role="group" aria-label="Tampilkan peringkat berdasarkan">
+          <button aria-pressed="true">Genre</button><button aria-pressed="false">Platform</button><button aria-pressed="false">Penerbit</button>
+        </div>
+      </div>
+      <p id="finding" class="lead" aria-live="polite"></p>
+      <div id="ranks"></div>
+      <p class="note">Setiap peringkat dihitung terpisah untuk rilisan 1995–2015. Arahkan penunjuk, ketuk, atau fokuskan batang untuk melihat kedua ukuran.</p>
+    </section>
+    <section id="perbandingan">
+      <div class="chapter"><span>03</span>Perbandingan</div>
+      <div class="heading">
+        <h2>Penjualan dan jumlah game</h2>
+        <div class="toggle" id="dimension" role="group" aria-label="Bandingkan berdasarkan">
+          <button aria-pressed="true">Genre</button><button aria-pressed="false">Platform</button><button aria-pressed="false">Penerbit</button>
+        </div>
+      </div>
+      <div class="compare">
+        <div>
+          <p id="scale" aria-live="polite"></p>
+          <div class="legend"><span class="sales">Penjualan (juta unit)</span><span class="games">Jumlah game</span></div>
+        </div>
+        <div id="both"></div>
+      </div>
+    </section>
+  </div>
+  <div class="wrap">
+    <section id="eksplorasi">
+      <div class="chapter"><span>04</span>Eksplorasi data</div>
+      <div class="heading">
+        <h2>Arsip rilisan</h2>
+        <button class="reset" id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>Atur ulang filter</button>
+      </div>
+      <div class="explorer">
+        <form id="filters"></form>
+        <div class="results">
+          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6"/></svg><input type="search" id="search" name="pencarian" autocomplete="off" aria-label="Cari tahun, genre, platform, atau penerbit" placeholder="Cari tahun, genre, platform, penerbit…"></label>
+          <div id="summary" aria-live="polite"></div>
+        </div>
+        <p class="note" id="tableHelp">Pilih judul kolom untuk mengurutkan data. Filter hanya berlaku untuk arsip ini dan ringkasannya.</p>
+        <div class="tableWrap" tabindex="0" role="region" aria-label="Tabel data hasil filter" aria-describedby="tableHelp">
+          <table>
+            <thead><tr><th scope="col"><button>Tahun</button></th><th scope="col"><button>Genre</button></th><th scope="col"><button>Platform</button></th><th scope="col"><button>Penerbit</button></th><th scope="col"><button>Jumlah game</button></th><th scope="col"><button>Penjualan (juta unit)</button></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="pagination"><span id="page" aria-live="polite"></span><button id="prev" aria-label="Halaman sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Halaman berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+    </section>
+    <section id="metode">
+      <div class="chapter"><span>05</span>Metode Kimball</div>
+      <h2>Di balik angka</h2>
+      <div class="method">
+        <article>
+          <h3>Empat langkah perancangan</h3>
+          <ol>
+            <li><b>Proses bisnis</b>Analisis penjualan global video game berdasarkan tahun rilis.</li>
+            <li><b>Tingkat detail</b>Satu baris mewakili satu catatan game pada satu platform. Kedua ukuran diringkas menurut masing-masing dimensi.</li>
+            <li><b>Dimensi</b>Platform, tahun, genre, dan penerbit memberi konteks pada setiap catatan.</li>
+            <li><b>Fakta</b>Jumlahkan Jumlah_Game untuk menghitung catatan dan Total_Penjualan untuk menghitung juta unit terjual.</li>
+          </ol>
+        </article>
+        <article>
+          <h3>Skema bintang <small lang="en">Star schema</small></h3>
+          <div class="schema">
+            <div>Platform<small>ID_Platform<br>Nama_Platform</small></div>
+            <div>Tahun<small>ID_Tahun<br>Tahun</small></div>
+            <div>Genre<small>ID_Genre<br>Nama_Genre</small></div>
+            <div>Penerbit<small>ID_Penerbit<br>Nama_Penerbit</small></div>
+            <div class="fact">Fakta penjualan<small>ID_Platform<br>ID_Tahun<br>ID_Genre<br>ID_Penerbit</small><small>Jumlah_Game<br>Total_Penjualan</small></div>
+          </div>
+        </article>
+      </div>
+      <article class="etl">
+        <h3>ETL dengan Tableau Prep</h3>
+        <ol>
+          <li><b>Ekstraksi</b><span>Impor <a href="https://www.kaggle.com/datasets/gregorut/videogamesales" target="_blank" rel="noopener noreferrer">vgsales.csv dari Kaggle ↗</a> sebagai berkas teks.</span></li>
+          <li><b>Pembersihan</b>Hapus Rank, Name, NA_Sales, EU_Sales, JP_Sales, dan Other_Sales. Ubah Year, Publisher, dan Global_Sales menjadi Tahun, Penerbit, dan Total_Penjualan.</li>
+          <li><b>Transformasi</b>Ubah Tahun menjadi tanggal. Isi tahun kosong dengan 01/01/1979. Satukan penerbit N/A dan Unknown sebagai “Tidak Diketahui”. Beri setiap baris nilai Jumlah_Game = 1.</li>
+          <li><b>Pemuatan</b>Jalankan alur dan ekspor 16.598 baris bersih ke CSV. Tableau Desktop menyaring tahun rilis 1995–2015 sebelum menentukan peringkat.</li>
+        </ol>
+      </article>
+      <details><summary>Sumber, batasan, dan pemeriksaan angka</summary>
+        <p>CSV di workbook Kelompok4 tabdesk.twbx cocok dengan CSV pendamping setelah format tanggal dan angka disamakan. Nilai 8.098,58 pada Gambar 3.23 adalah salah ketik yang dikoreksi dalam laporan. Penjumlahan ulang menghasilkan 8.089,58 juta unit, sama dengan dashboard akhir.</p>
+        <p>Periode ini mengecualikan 1.105 catatan, termasuk 271 catatan bertahun pengganti 1979. Tahun mengacu pada waktu rilis. Data tidak menunjukkan kapan pembelian terjadi. Nama game dan wilayah sudah dihapus sehingga jumlah judul unik dan rincian wilayah tidak dapat dihitung.</p>
+        <p>Unduhan CSV mencakup seluruh periode 1995–2015. Filter eksplorasi hanya berlaku untuk tabel dan ringkasan hasilnya.</p>
+      </details>
+    </section>
+    <section class="conclusion">
+      <div class="chapter"><span>06</span>Kesimpulan</div>
+      <h2>Action memimpin penjualan dan jumlah game</h2>
+      <p>Action mencatat 3.048 game dan 1.631,44 juta unit terjual. Untuk platform dan penerbit, pemimpinnya berbeda. DS dan Electronic Arts memiliki katalog terbesar dalam data ini, sedangkan PS2 dan Nintendo mencatat penjualan tertinggi.</p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap"><div><b>Data Warehouse · Kelompok 4</b><br>Aisyah Wulandari &amp; M. Aditya Alsirazi</div><span>Politeknik Caltex Riau · 2026</span><a href="#ringkasan">Kembali ke atas ↑</a></div></footer>
+<div id="tip" role="tooltip" hidden></div>
+</body>
+</html>

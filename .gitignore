@@ -1,0 +1,5 @@
+.agents/
+references/
+node_modules/
+.env
+.env.*
